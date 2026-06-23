@@ -16,7 +16,9 @@ const client = new MongoClient(MONGO_URI);
  */
 async function connectDB() {
     try {
-        // Tu código aquí
+        // Conectamos el cliente al servidor
+        await client.connect();
+        console.log("¡Conectado exitosamente a MongoDB Atlas!");
         
     } catch (error) {
         console.error("Error al conectar a MongoDB:", error);
